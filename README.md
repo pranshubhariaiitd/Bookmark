@@ -21,14 +21,3 @@ scrollbar at that position. Label bookmarks and jump back to them from the popup
 - In the popup: edit the label, click the dot to change color, **Go** to jump, **Delete** to remove.
 
 Pages that were already open when you installed the extension need a reload.
-
-## Files
-| File | Role |
-|---|---|
-| manifest.json | MV3 manifest, permissions, content script, popup, shortcut |
-| shared.js | Colors and URL normalization shared by all parts |
-| content.js | Captures the selection, measures Y, finds anchors, builds marker CSS, scrolls/flashes |
-| markers.css | Static marker/flash styling |
-| background.js | Service worker: storage, messaging, CSS injection, menus, navigation |
-| popup.html / popup.css / popup.js | Bookmark manager UI |
-| icons/ | Toolbar icons |
